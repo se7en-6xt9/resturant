@@ -1,0 +1,8 @@
+{
+  "name": "Brew Haven",
+  "description": "A modern cafe and restaurant website with a complete ordering system and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

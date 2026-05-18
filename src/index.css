@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-50: #F5F2ED;
+  --color-cream-100: #EBE7E0;
+  --color-cream-200: #D9D4CC;
+  
+  --color-coffee-100: #EBE7E0; /* Map to secondary bg */
+  --color-coffee-200: #D9D4CC; /* Map to border */
+  --color-coffee-300: #D4A373; /* Primary Accent / Gold */
+  --color-coffee-400: #D4A373; /* Primary Accent */
+  --color-coffee-500: #8C7B70; /* Muted Text */
+  --color-coffee-600: #8C7B70; /* Muted Darker */
+  --color-coffee-700: #4B3B31; /* Secondary Dark */
+  --color-coffee-800: #2C1810; /* Primary Dark */
+  --color-coffee-900: #2C1810; /* Primary Dark */
+}
+
+body {
+  background-color: var(--color-cream-50);
+  color: var(--color-coffee-900);
+}
